@@ -1,10 +1,6 @@
 <h1 align="center">Hi, I'm nosay 👋</h1>
 
 <p align="center">
-  <strong>Linux · C · Python · Wayland</strong>
-</p>
-
-<p align="center">
   I build small, useful tools close to the system.
 </p>
 
@@ -16,6 +12,10 @@
 - 🧰 Interested in system monitoring, security tooling, and C/Python software
 - 🪟 Building a small Wayland compositor with wlroots
 - 🌱 Automating this profile and growing a bonsai from commits
+
+<p align="center">
+  <img src="output/bonsai.gif" width="384" alt="A bonsai that grows with repository activity"/>
+</p>
 
 ### Featured projects
 
@@ -37,8 +37,4 @@
 
 <p align="center">
   <a href="https://github.com/nosayyy">github.com/nosayyy</a>
-</p>
-
-<p align="center">
-  <img src="output/bonsai.gif" width="384" alt="A bonsai that grows with repository activity"/>
 </p>
